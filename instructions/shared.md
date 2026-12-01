@@ -41,11 +41,6 @@ Each bullet in the file is one entry:
 - A problem found along the way and outside the task is a proposal, owned remote or not: list it for the user, who decides whether it gets an issue or gets folded into the current work.
 - These stay single-turn, explicit-permission actions on an owned remote too: merging a PR/MR or enabling auto-merge; pushing to the default branch or a protected branch; deleting branches, tags, releases, or issues; creating tags or releases; changing repo settings, secrets, or visibility.
 
-## Re-documentation projects
-
-- A folder with a `redoc.config.json` is a re-documentation project. Before you write a script in one, decide where it lives: a script a second redoc project would run unchanged goes into `~/devel/techdoc-tools` and is committed there; a script that names this project's items, sources, people or findings goes into the project's `tools/`. The toolbox README ("What is here and what is not") holds the full rule; a toolbox script finds the project through `lib/project.js` and the bundles through `lib/bundles.js`.
-- Before text goes into an Aligned Elements item of a redoc project, by register, script or by hand, read `~/devel/techdoc-tools/AE-ITEM-TEXT.md`: the text rules of all redoc projects (content only, no local knowledge, open points and legacy weaknesses as comments, notes and sources, figures, the level of a requirement).
-
 ## Secrets
 
 - Never read, print, log, or commit credential material: `.env*` files, `*.pem`, `*.key`, SSH keys, API tokens, connection strings, Key Vault values.

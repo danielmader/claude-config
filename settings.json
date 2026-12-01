@@ -31,8 +31,6 @@
       "Read",
       "Edit(**)",
       "Write(**)",
-      "mcp__aligned-elements",
-      "mcp__roxtra-mcp",
       "WebSearch",
       "Bash(cat *)",
       "Bash(head *)",
